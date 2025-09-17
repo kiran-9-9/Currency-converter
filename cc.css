@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f6f7fb;
+    color: #111827;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.conatiner{
+    height: auto;
+    width: 100%;
+    max-width: 520px;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    padding: 24px;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.amount{
+    margin-bottom: 16px;
+}
+
+.amount label{
+    display: block;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #374151;
+}
+
+.amount .text{
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.dropdown{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: space-between;
+}
+
+.from, .to{
+    flex: 1 1 0;
+}
+
+.selectcontainer{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 8px 10px;
+}
+
+.selectcontainer img{
+    width: 36px;
+    height: 24px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.selectcontainer select{
+    flex: 1;
+    padding: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+}
+
+.swap-btn{
+    border: none;
+    background: #111827;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 10px 12px;
+    cursor: pointer;
+}
+
+.finalmsg{
+    margin-top: 16px;
+    padding: 12px;
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+}
+
+#convert-btn{
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px 16px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#convert-btn:hover{
+    background: #1d4ed8;
+}
+
+@media (max-width: 480px){
+    .selectcontainer img{ display: none; }
+}
